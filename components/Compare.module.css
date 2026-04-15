@@ -1,0 +1,98 @@
+.section {
+  background: var(--shift-bg);
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.card {
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.bad {
+  background: var(--compare-bad-bg);
+}
+
+.good {
+  background: var(--compare-good-bg);
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--text);
+}
+
+.badge {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.badgeBad {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.badgeGood {
+  background: rgba(16, 185, 129, 0.15);
+  color: #6ee7b7;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14.5px;
+  color: var(--text-dim);
+}
+
+.card li:last-child {
+  border-bottom: 0;
+}
+
+.card li svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.bad li svg {
+  color: #ef4444;
+}
+
+.good li svg {
+  color: #10b981;
+}
+
+.good li {
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .compare {
+    grid-template-columns: 1fr;
+  }
+}

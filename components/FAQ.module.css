@@ -1,0 +1,46 @@
+.faq {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.item {
+  border-bottom: 1px solid var(--border);
+  padding: 22px 0;
+  cursor: pointer;
+}
+
+.question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  font-size: 17px;
+  color: var(--text);
+}
+
+.question::after {
+  content: '+';
+  font-size: 24px;
+  color: var(--text-dim);
+  transition: transform 0.3s;
+  font-weight: 300;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.open .question::after {
+  transform: rotate(45deg);
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  color: var(--text-dim);
+  font-size: 15px;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.open .answer {
+  max-height: 600px;
+  padding-top: 14px;
+}
