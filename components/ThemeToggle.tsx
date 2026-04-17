@@ -4,8 +4,8 @@ import { useTheme } from '@/context/ThemeContext';
 import styles from './ThemeToggle.module.css';
 
 export default function ThemeToggle() {
-  const { theme, toggleTheme } = useTheme();
-  const isDark = theme === 'dark';
+  const { theme, toggleTheme, mounted } = useTheme();
+  const isDark = !mounted || theme === 'dark';
 
   return (
     <button
@@ -17,11 +17,11 @@ export default function ThemeToggle() {
       <span className={`${styles.track} ${isDark ? styles.trackDark : styles.trackLight}`}>
         <span className={`${styles.thumb} ${isDark ? styles.thumbDark : styles.thumbLight}`}>
           {isDark ? (
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg key="moon" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
           ) : (
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg key="sun" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="12" cy="12" r="5" />
               <line x1="12" y1="1" x2="12" y2="3" />
               <line x1="12" y1="21" x2="12" y2="23" />

@@ -40,7 +40,7 @@ export default function Features() {
         <div className="section-head reveal">
           <span className="eyebrow">Platform capabilities</span>
           <h2 className="display">
-            Everything a vision team needs — nothing they don&apos;t.
+            All the tools you need to deploy, scale, and act on vision AI.
           </h2>
         </div>
 

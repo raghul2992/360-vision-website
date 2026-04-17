@@ -20,6 +20,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
 
 .logo {
@@ -30,27 +31,15 @@
   font-size: 17px;
   letter-spacing: -0.01em;
   color: var(--text);
-}
-
-.logoMark {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #3b82f6, #06b6d4);
-  display: grid;
-  place-items: center;
-  box-shadow: 0 8px 24px -8px rgba(59, 130, 246, 0.6);
   flex-shrink: 0;
 }
 
-.logoMark svg {
-  width: 18px;
-  height: 18px;
-  color: white;
-}
-
-.brandDot {
-  color: var(--brand);
+.logoImg {
+  height: 96px;
+  width: 240px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
 }
 
 .links {
@@ -74,8 +63,116 @@
   align-items: center;
 }
 
-@media (max-width: 768px) {
-  .links {
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s;
+}
+
+.hamburger:hover {
+  background: var(--surface, rgba(127, 127, 127, 0.08));
+}
+
+.bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.2s ease;
+}
+
+.bar1Open {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.bar2Open {
+  opacity: 0;
+}
+
+.bar3Open {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobilePanel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 20px 32px;
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  max-height: calc(100vh - 100%);
+  overflow-y: auto;
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.2);
+}
+
+.mobilePanelOpen {
+  display: flex;
+}
+
+.mobileLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobileLinks a {
+  display: block;
+  padding: 14px 4px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobileLinks a:last-child {
+  border-bottom: none;
+}
+
+.mobileCta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.mobileCta a {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .logoImg {
+    height: 88px;
+    width: 220px;
+  }
+  .links,
+  .signIn,
+  .bookDemo {
     display: none;
+  }
+  .hamburger {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .logoImg {
+    height: 72px;
+    width: 180px;
   }
 }

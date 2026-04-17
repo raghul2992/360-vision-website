@@ -17,17 +17,17 @@ const faqs = [
     a: 'Yes. 360Vision.ai detects PPE compliance, restricted‑zone access, and safety violations instantly. Alerts are triggered in real time to prevent accidents and reduce risks — over Slack, SMS, or your existing SCADA.',
   },
   {
-    q: 'How long does deployment take?',
-    a: 'Most customers are in production within 48 hours. Custom model training adds 1–3 weeks depending on data availability and use‑case complexity.',
+    q: 'How long does integration take?',
+    a: 'Most customers integrate in under 2 minutes using their existing RTSP / ONVIF streams. Custom model training adds 1–3 weeks depending on data availability and use‑case complexity.',
   },
   {
     q: 'Is my data secure?',
     a: 'Yes. We offer on‑prem and air‑gapped deployments, are SOC‑2 ready, GDPR compliant, and support SSO, RBAC, and full audit trails. Your video never leaves your network unless you choose our cloud option.',
   },
-  {
-    q: 'How is pricing structured?',
-    a: 'Per‑camera, per‑month subscriptions scaled to your deployment, with volume discounts for enterprise rollouts. Book a demo for a tailored ROI model.',
-  },
+  // {
+  //   q: 'How is pricing structured?',
+  //   a: 'Per‑camera, per‑month subscriptions scaled to your deployment, with volume discounts for enterprise rollouts. Book a demo for a tailored ROI model.',
+  // },
 ];
 
 export default function FAQ() {
@@ -44,11 +44,11 @@ export default function FAQ() {
           <h2 className="display">Questions, answered.</h2>
         </div>
 
-        <div className={styles.faq}>
+        <div className={`${styles.faq} reveal`}>
           {faqs.map((item, i) => (
             <div
               key={i}
-              className={`${styles.item} reveal ${openIndex === i ? styles.open : ''}`}
+              className={`${styles.item} ${openIndex === i ? styles.open : ''}`}
               onClick={() => toggle(i)}
             >
               <div className={styles.question}>{item.q}</div>

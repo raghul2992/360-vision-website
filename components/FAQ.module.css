@@ -20,16 +20,21 @@
 
 .question::after {
   content: '+';
-  font-size: 24px;
+  font-size: 28px;
+  line-height: 1;
   color: var(--text-dim);
-  transition: transform 0.3s;
+  transition: color 0.2s;
   font-weight: 300;
   flex-shrink: 0;
   margin-left: 16px;
+  display: inline-block;
+  width: 20px;
+  text-align: center;
 }
 
 .open .question::after {
-  transform: rotate(45deg);
+  content: '−';
+  color: var(--text);
 }
 
 .answer {

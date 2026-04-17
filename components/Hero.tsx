@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useLiveClock } from '@/hooks/useLiveClock';
 import styles from './Hero.module.css';
 
@@ -18,7 +17,7 @@ export default function Hero() {
 
           <h1 className={`display ${styles.heroH1}`}>
             Turn any camera into an{' '}
-            <span className={styles.gradient}>intelligent sentinel</span>.
+            <span className={styles.gradient}>intelligent Monitor</span>.
           </h1>
 
           <p className={styles.heroSub}>
@@ -28,20 +27,20 @@ export default function Hero() {
           </p>
 
           <div className={styles.heroCta}>
-            <Link href="#contact" className="btn btn-primary btn-lg">
+            <a href="#contact" className="btn btn-primary btn-lg">
               Schedule a live demo{' '}
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
                 <path d="M5 12h14M13 5l7 7-7 7" />
               </svg>
-            </Link>
-            <Link href="#how" className="btn btn-ghost btn-lg">
+            </a>
+            <a href="#how" className="btn btn-ghost btn-lg">
               See how it works
-            </Link>
+            </a>
           </div>
 
           {/* Trust badges */}
           <div className={styles.heroTrust}>
-            {['SOC 2 Ready', 'On‑Prem or Cloud', 'GDPR Compliant', 'Deploy in 48h'].map((item) => (
+            {[ 'On‑Prem or Cloud', 'GDPR Compliant', 'Deploy in 48h'].map((item) => (
               <span key={item}>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <polyline points="20 6 9 17 4 12" />

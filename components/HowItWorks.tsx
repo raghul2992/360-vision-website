@@ -34,8 +34,7 @@ export default function HowItWorks() {
           <span className="eyebrow">How it works</span>
           <h2 className="display">Capture. Analyze. Act.</h2>
           <p>
-            Three steps from installed camera to actionable intelligence — no GPU
-            farm, no model training PhD required.
+            No complex infrastructure or AI expertise required.
           </p>
         </div>
 

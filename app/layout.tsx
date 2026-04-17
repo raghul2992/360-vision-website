@@ -3,7 +3,7 @@ import { ThemeProvider } from '@/context/ThemeContext';
 import '@/styles/globals.css';
 
 export const metadata: Metadata = {
-  title: '360Vision.ai — Turn Any Camera Into an Intelligent Sentinel',
+  title: '360Vision.ai — Turn Any Camera Into an Intelligent Monitor',
   description:
     '360Vision.ai transforms existing CCTV into AI-powered vision systems for engineering and retail. 99.8% detection accuracy, 24/7 autonomous monitoring, zero hardware replacement.',
   keywords: [
@@ -16,8 +16,13 @@ export const metadata: Metadata = {
     'manufacturing AI',
     '360Vision',
   ],
+  icons: {
+    icon: '/images/Favicon.png',
+    shortcut: '/images/Favicon.png',
+    apple: '/images/Favicon.png',
+  },
   openGraph: {
-    title: '360Vision.ai — Turn Any Camera Into an Intelligent Sentinel',
+    title: '360Vision.ai — Turn Any Camera Into an Intelligent Monitor',
     description:
       'Real‑time defect detection, safety enforcement, and operations intelligence — at 99.8% accuracy.',
     type: 'website',

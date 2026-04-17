@@ -29,25 +29,19 @@
   color: var(--text);
 }
 
-.logoMark {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #3b82f6, #06b6d4);
-  display: grid;
-  place-items: center;
-  box-shadow: 0 8px 24px -8px rgba(59, 130, 246, 0.6);
-  flex-shrink: 0;
+.logoImg {
+  height: 128px;
+  width: 300px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
 }
 
-.logoMark svg {
-  width: 18px;
-  height: 18px;
-  color: white;
-}
-
-.dot {
-  color: var(--brand);
+@media (max-width: 768px) {
+  .logoImg {
+    height: 96px;
+    width: 220px;
+  }
 }
 
 .col h4 {

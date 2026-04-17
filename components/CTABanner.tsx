@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import styles from './CTABanner.module.css';
 
 export default function CTABanner() {
@@ -15,12 +14,12 @@ export default function CTABanner() {
             modelling included, no commitment.
           </p>
           <div className={styles.btns}>
-            <Link href="#contact" className="btn btn-primary btn-lg">
+            <a href="#contact" className="btn btn-primary btn-lg">
               Book your live demo →
-            </Link>
-            <Link href="#faq" className="btn btn-ghost btn-lg">
+            </a>
+            <a href="#faq" className="btn btn-ghost btn-lg">
               Read FAQs
-            </Link>
+            </a>
           </div>
         </div>
       </div>
